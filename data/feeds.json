@@ -1,26 +1,26 @@
 {
-  "built_at": "2026-12-16T04:41:49Z",
+  "built_at": "2026-12-16T19:50:16Z",
   "sources": {
     "legisinfo": {
-      "fetched_at": "2026-12-16T04:41:49Z",
+      "fetched_at": "2026-12-16T19:50:16Z",
       "count": 92,
       "ok": true,
       "error": null,
-      "hash": "87ac22fbb7b867b32268a1f4ac2bac9a0419775fac354b642216f740f4f3d9d3"
+      "hash": "ac37eda5fcb526937dc0dfec8e7850ca443ef6d30dbb4fc8dbba894be98b59c3"
     },
     "gazette": {
-      "fetched_at": "2026-12-16T04:41:49Z",
+      "fetched_at": "2026-12-16T19:50:16Z",
       "count": 16,
       "ok": true,
       "error": null,
       "hash": "f29faac6dc01ceedbc5eb32d09c26867c22ad2df83a4538cc2747aa818ff52c0"
     },
     "canadabuys": {
-      "fetched_at": "2026-12-16T04:41:49Z",
-      "count": 6,
+      "fetched_at": "2026-12-16T19:50:16Z",
+      "count": 4,
       "ok": true,
       "error": null,
-      "hash": "2eb7393e5db8123acf18748c44f3f3cf5dbea7ce56fef98cc399c6a4822f5dc0"
+      "hash": "ed29b63a92ed10014958a7d7f10f3e07271a7baf62997728969f0ff4eac88c0a"
     }
   },
   "records": [
@@ -79,12 +79,12 @@
     {
       "id": "bill-c-219",
       "title": "Bill C-219: International Anti-Corruption and Human Rights Act (Sergei Magnitsky Law No. 3)",
-      "body": "Third reading on November 25, 2026 (Senate)",
+      "body": "Royal assent on December 16, 2026 (Senate)",
       "policyStage": 4,
       "domains": [
         "international-defence"
       ],
-      "opens": "2026-11-25",
+      "opens": "2026-12-16",
       "closes": null,
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-219",
@@ -96,12 +96,12 @@
     {
       "id": "bill-c-22",
       "title": "Bill C-22: Lawful Access Act, 2026",
-      "body": "The Senate does not insist on its amendment(s) on December 14, 2026 (Senate)",
+      "body": "Royal assent on December 16, 2026 (Senate)",
       "policyStage": 4,
       "domains": [
         "digital-data-privacy"
       ],
-      "opens": "2026-12-14",
+      "opens": "2026-12-16",
       "closes": null,
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-22",
@@ -130,10 +130,10 @@
     {
       "id": "bill-c-222",
       "title": "Bill C-222: Relieving Grieving Parents of an Administrative Burden Act (Evan's Law)",
-      "body": "Third reading on December 8, 2026 (Senate)",
+      "body": "Royal assent on December 16, 2026 (Senate)",
       "policyStage": 4,
       "domains": [],
-      "opens": "2026-12-08",
+      "opens": "2026-12-16",
       "closes": null,
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-222",
@@ -212,12 +212,12 @@
     {
       "id": "bill-c-230",
       "title": "Bill C-230: An Act to amend the Financial Administration Act and to make consequential amendments to other Acts (debt forgiveness registry)",
-      "body": "Third reading on December 3, 2026 (Senate)",
+      "body": "Royal assent on December 16, 2026 (Senate)",
       "policyStage": 4,
       "domains": [
         "economy-finance-trade"
       ],
-      "opens": "2026-12-03",
+      "opens": "2026-12-16",
       "closes": null,
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-230",
@@ -752,12 +752,12 @@
     {
       "id": "bill-c-31",
       "title": "Bill C-31: Budget 2025 Implementation Act, No. 2",
-      "body": "Third reading on December 9, 2026 (Senate)",
+      "body": "Royal assent on December 16, 2026 (Senate)",
       "policyStage": 4,
       "domains": [
         "economy-finance-trade"
       ],
-      "opens": "2026-12-09",
+      "opens": "2026-12-16",
       "closes": null,
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-31",
@@ -852,10 +852,10 @@
     {
       "id": "bill-c-39",
       "title": "Bill C-39: Building Canada Strong Act",
-      "body": "Debate at third reading on December 15, 2026 (Senate)",
+      "body": "Royal assent on December 16, 2026 (Senate)",
       "policyStage": 4,
       "domains": [],
-      "opens": "2026-12-15",
+      "opens": "2026-12-16",
       "closes": null,
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-39",
@@ -867,12 +867,12 @@
     {
       "id": "bill-c-40",
       "title": "Bill C-40: Strengthening Canada's Defence Sector Act",
-      "body": "Debate at third reading on December 15, 2026 (Senate)",
+      "body": "Royal assent on December 16, 2026 (Senate)",
       "policyStage": 4,
       "domains": [
         "international-defence"
       ],
-      "opens": "2026-12-15",
+      "opens": "2026-12-16",
       "closes": null,
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-40",
@@ -884,12 +884,12 @@
     {
       "id": "bill-c-41",
       "title": "Bill C-41: Medical Assistance in Dying Safeguards Act",
-      "body": "Second reading and referral to committee on November 17, 2026 (House of Commons)",
+      "body": "Pre-study of House bill on December 16, 2026 (Senate)",
       "policyStage": 4,
       "domains": [
         "health"
       ],
-      "opens": "2026-11-17",
+      "opens": "2026-12-15",
       "closes": null,
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-41",
@@ -901,14 +901,14 @@
     {
       "id": "bill-c-42",
       "title": "Bill C-42: Grocery and Housing Affordability Act",
-      "body": "Third reading on December 8, 2026 (Senate)",
+      "body": "Royal assent on December 16, 2026 (Senate)",
       "policyStage": 4,
       "domains": [
         "agriculture-food",
         "economy-finance-trade",
         "transport-infrastructure-housing"
       ],
-      "opens": "2026-12-08",
+      "opens": "2026-12-16",
       "closes": null,
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-42",
@@ -937,12 +937,12 @@
     {
       "id": "bill-c-44",
       "title": "Bill C-44: Appropriation Act No. 4, 2026-27",
-      "body": "Third reading on December 14, 2026 (Senate)",
+      "body": "Royal assent on December 16, 2026 (Senate)",
       "policyStage": 4,
       "domains": [
         "economy-finance-trade"
       ],
-      "opens": "2026-12-14",
+      "opens": "2026-12-16",
       "closes": null,
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-44",
@@ -1342,10 +1342,10 @@
     {
       "id": "bill-s-246",
       "title": "Bill S-246: Wartime Service Recognition Act",
-      "body": "Concurrence in the motion respecting House of Commons Amendments on December 2, 2026 (Senate)",
+      "body": "Royal assent on December 16, 2026 (Senate)",
       "policyStage": 4,
       "domains": [],
-      "opens": "2026-12-02",
+      "opens": "2026-12-16",
       "closes": null,
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-246",
@@ -1772,95 +1772,65 @@
       "tip": ""
     },
     {
-      "id": "tender-cb-26-13080406",
-      "title": "Monitoring and Evaluation Services for International Assistance Programming",
-      "body": "The Department of Foreign Affairs, Trade and Development (DFATD), operating as Global Affairs Canada (GAC), requires access to qualified suppliers capable of providing professional Monitoring and Evaluation (M&E) services in support of Canada's International Assistance programming. The objective of this Supply Arrangement (SA) is to establish a pool of pre-qualified suppliers capable of providing specialized M&E services through two distinct...",
+      "id": "tender-cb-382-76732828",
+      "title": "Request for Standing Offer – Engineering Services for National Parks and National Historic Sites in the Province of Ontario.",
+      "body": "5P468-26-0006/A Request for Standing Offer – Engineering Services for National Parks and National Historic Sites in the Province of Ontario. BIDS RECEIVED BY FAX AND EMAIL WILL BE ACCEPTED AS OFFICIAL. PARKS CANADA IS NOT CURRENTLY ACCEPTING BIDS VIA SAP ARIBA, YOU MUST SUBMIT YOUR BID VIA FAX OR EMAIL AS INDICATED IN THE SOLICITATION DOCUMENT. BIDS RECEIVED IN-PERSON OR...",
+      "policyStage": 2,
+      "domains": [],
+      "opens": "2026-12-16",
+      "closes": "2027-02-04",
+      "open_to": "organisation",
+      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-382-76732828",
+      "source_kind": "tender",
+      "verified_on": "2026-12-16",
+      "expires_on": "2027-02-04",
+      "tip": ""
+    },
+    {
+      "id": "tender-cb-624-44473755",
+      "title": "Air Break Switch and Pole Replacement",
+      "body": "Air Break Switch and Pole Replacement This requirement is for: The Correctional Service of Canada, Beaver Creek Institution in Gravenhurst, Ontario. Reissue of Solicitation: This solicitation cancels and supersedes previous solicitation number 21443-27-5505854 dated 2026-09-15 with a closing of 2026-10-06 at 10:00 EST and solicitation number 21422-27-5436048 dated 2026-07-06 with a closing date of 2026-07-30 at 10:00 EST. A debriefing...",
+      "policyStage": 2,
+      "domains": [],
+      "opens": "2026-12-16",
+      "closes": "2027-01-28",
+      "open_to": "organisation",
+      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-624-44473755",
+      "source_kind": "tender",
+      "verified_on": "2026-12-16",
+      "expires_on": "2027-01-28",
+      "tip": ""
+    },
+    {
+      "id": "tender-cb-726-23486921",
+      "title": "Energy-Market Analysis Services",
+      "body": "BIDS RECEIVED BY EMAIL WILL BE ACCEPTED AS OFFICIAL. CANADA ENERGY REGULATOR IS NOT CURRENTLY ACCEPTING BIDS VIA SAP ARIBA, YOU MUST SUBMIT YOUR BID VIA EMAIL AS INDICATED IN THE SOLICITATION DOCUMENT. BIDS RECEIVED IN-PERSON OR BY COURIER WILL NOT BE ACCEPTED. The only acceptable email address for responses to the bid solicitation is proposals.propositions@cer-rec.gc.ca . Bids submitted by...",
       "policyStage": 2,
       "domains": [
-        "international-defence"
+        "energy-natural-resources"
       ],
-      "opens": "2026-12-15",
-      "closes": "2027-01-31",
+      "opens": "2026-12-16",
+      "closes": "2027-01-19",
       "open_to": "organisation",
-      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-26-13080406",
+      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-726-23486921",
       "source_kind": "tender",
       "verified_on": "2026-12-16",
-      "expires_on": "2027-01-31",
+      "expires_on": "2027-01-19",
       "tip": ""
     },
     {
-      "id": "tender-cb-660-35330684",
-      "title": "Community Residential Facility (CRF) - Dismas Society - Lavers House",
-      "body": "ACAN CRF Atlantic – Dismas Society Lavers House 2027-2028 An advanced contract award notice (ACAN) is a public notice indicating to the supplier community that a department or agency intends to award a contract for goods, services or construction to a pre-identified supplier, thereby allowing other suppliers to signal their interest in bidding, by submitting a statement of capabilities. If...",
+      "id": "tender-ws6032064477-doc6032361124",
+      "title": "RFP - AI Services",
+      "body": "Request for Proposal issued to Band 3 suppliers under the AI Source List, requesting offers for professional services to support the end-to-end design, development, and implementation of AI, machine learning, and advanced analytics software solutions.",
       "policyStage": 2,
       "domains": [],
       "opens": "2026-12-15",
-      "closes": "2027-01-04",
+      "closes": "2027-01-24",
       "open_to": "organisation",
-      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-660-35330684",
+      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/WS6032064477-Doc6032361124",
       "source_kind": "tender",
       "verified_on": "2026-12-16",
-      "expires_on": "2027-01-04",
-      "tip": ""
-    },
-    {
-      "id": "tender-cb-682-65088532",
-      "title": "UAV-Based LiDAR and Photogrammetric Survey System",
-      "body": "The objective is for the National Research Council of Canada (NRC) to procure a complete enterprise Unmanned Aerial Vehicle (UAV) LiDAR mapping solution to support advanced research, environmental monitoring, precision agriculture, ecosystem assessment, geospatial modelling, and field-based phenotyping activities. The system will provide high-resolution three-dimensional (3D) spatial data, LiDAR point clouds, RGB imagery, and digital terrain and canopy models to...",
-      "policyStage": 2,
-      "domains": [],
-      "opens": "2026-12-15",
-      "closes": "2027-01-20",
-      "open_to": "organisation",
-      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-682-65088532",
-      "source_kind": "tender",
-      "verified_on": "2026-12-16",
-      "expires_on": "2027-01-20",
-      "tip": ""
-    },
-    {
-      "id": "tender-cb-752-50547150",
-      "title": "Comparative Cost Analysis of Single and Dual Exit 3–6 Storey Residential Building Archetypes",
-      "body": "The purpose of the proposed work is to prepare a comparative cost analysis of six (6) 3- to 6-storey residential building archetypes, each evaluated with both Single Exit and Dual Exit designs. The analysis will quantify and clearly assess cost implications, differences, and potential savings or losses between the egress configurations. The work will be performed at the Class C...",
-      "policyStage": 2,
-      "domains": [],
-      "opens": "2026-12-15",
-      "closes": "2027-01-04",
-      "open_to": "organisation",
-      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-752-50547150",
-      "source_kind": "tender",
-      "verified_on": "2026-12-16",
-      "expires_on": "2027-01-04",
-      "tip": ""
-    },
-    {
-      "id": "tender-cb-974-478628",
-      "title": "Stream 2.12 Evaluation Services Consultant Level 2 (Intermediate)",
-      "body": "The Department of National Defence has a requirement for One (1) Evaluations services consultant 2.12 - level 2 (intermediate); to provide a comprehensive review of the literature on military socialization, ongoing adaptation, and career transitions across the Canadian Armed Forces (CAF) career cycle, identifying the key challenges and enablers experienced at key transition points.",
-      "policyStage": 2,
-      "domains": [],
-      "opens": "2026-12-15",
-      "closes": "2027-01-15",
-      "open_to": "organisation",
-      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-974-478628",
-      "source_kind": "tender",
-      "verified_on": "2026-12-16",
-      "expires_on": "2027-01-15",
-      "tip": ""
-    },
-    {
-      "id": "tender-ws5723523117-doc6036858354",
-      "title": "W6862-260176 - UPS Calibrations",
-      "body": "Request for Proposal from Department of Public Works and Government Services (PSPC), closes 2027-01-05.",
-      "policyStage": 2,
-      "domains": [],
-      "opens": "2026-12-15",
-      "closes": "2027-01-05",
-      "open_to": "organisation",
-      "source_url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110034241?anId=ANONYMOUS",
-      "source_kind": "tender",
-      "verified_on": "2026-12-16",
-      "expires_on": "2027-01-05",
+      "expires_on": "2027-01-24",
       "tip": ""
     }
   ]
