@@ -1,26 +1,26 @@
 {
-  "built_at": "2026-12-15T07:28:25Z",
+  "built_at": "2026-12-16T04:41:49Z",
   "sources": {
     "legisinfo": {
-      "fetched_at": "2026-12-15T07:28:25Z",
+      "fetched_at": "2026-12-16T04:41:49Z",
       "count": 92,
       "ok": true,
       "error": null,
-      "hash": "70222c789b4c09b3819924f7076dbd0a31949e7b5077252b618acfd59853d8b8"
+      "hash": "87ac22fbb7b867b32268a1f4ac2bac9a0419775fac354b642216f740f4f3d9d3"
     },
     "gazette": {
-      "fetched_at": "2026-12-15T07:28:25Z",
+      "fetched_at": "2026-12-16T04:41:49Z",
       "count": 16,
       "ok": true,
       "error": null,
-      "hash": "44516bcd3fce4b2edc7dd5197d115e1ac1c0091dcd7a1b988e4420a2e4b1a300"
+      "hash": "f29faac6dc01ceedbc5eb32d09c26867c22ad2df83a4538cc2747aa818ff52c0"
     },
     "canadabuys": {
-      "fetched_at": "2026-12-15T07:28:25Z",
-      "count": 4,
+      "fetched_at": "2026-12-16T04:41:49Z",
+      "count": 6,
       "ok": true,
       "error": null,
-      "hash": "ab360591f01ddc3d240144e49c9401d8b0cca2f9101207b0d16f2b902ed4cec8"
+      "hash": "2eb7393e5db8123acf18748c44f3f3cf5dbea7ce56fef98cc399c6a4822f5dc0"
     }
   },
   "records": [
@@ -37,7 +37,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-10",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -54,7 +54,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-21",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -72,7 +72,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-218",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -89,7 +89,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-219",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -106,7 +106,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-22",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -123,7 +123,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-221",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -138,7 +138,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-222",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -153,7 +153,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-223",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -171,7 +171,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-224",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -188,7 +188,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-226",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -205,7 +205,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-227",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -222,7 +222,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-230",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -237,7 +237,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-231",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -252,7 +252,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-234",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -267,7 +267,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-235",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -284,7 +284,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-236",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -301,7 +301,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-238",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -318,7 +318,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-241",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -335,7 +335,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-244",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -352,7 +352,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-247",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -369,7 +369,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-255",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -384,7 +384,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-259",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -402,7 +402,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-261",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -417,7 +417,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-263",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -432,7 +432,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-264",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -450,7 +450,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-266",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -465,7 +465,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-267",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -482,7 +482,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-268",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -499,7 +499,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-269",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -514,7 +514,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-27",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -529,7 +529,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-270",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -546,7 +546,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-28",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -563,7 +563,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-292",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -580,7 +580,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-293",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -597,7 +597,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-294",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -614,7 +614,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-295",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -631,7 +631,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-296",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -646,7 +646,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-297",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -661,7 +661,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-298",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -679,7 +679,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-299",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -696,7 +696,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-300",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -713,7 +713,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-301",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -728,7 +728,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-302",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -745,7 +745,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-303",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -762,7 +762,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-31",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -777,7 +777,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-34",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -794,7 +794,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-35",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -811,7 +811,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-36",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -828,7 +828,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-37",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -845,39 +845,39 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-38",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
     {
       "id": "bill-c-39",
       "title": "Bill C-39: Building Canada Strong Act",
-      "body": "Referral to committee on December 10, 2026 (Senate)",
+      "body": "Debate at third reading on December 15, 2026 (Senate)",
       "policyStage": 4,
       "domains": [],
-      "opens": "2026-12-10",
+      "opens": "2026-12-15",
       "closes": null,
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-39",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
     {
       "id": "bill-c-40",
       "title": "Bill C-40: Strengthening Canada's Defence Sector Act",
-      "body": "Referral to committee on December 10, 2026 (Senate)",
+      "body": "Debate at third reading on December 15, 2026 (Senate)",
       "policyStage": 4,
       "domains": [
         "international-defence"
       ],
-      "opens": "2026-12-10",
+      "opens": "2026-12-15",
       "closes": null,
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-40",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -894,7 +894,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-41",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -913,7 +913,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-42",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -930,7 +930,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-43",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -947,7 +947,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/C-44",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -964,7 +964,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-202",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -979,7 +979,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-205",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -996,7 +996,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-208",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1011,7 +1011,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-209",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1028,7 +1028,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-210",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1045,7 +1045,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-211",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1062,7 +1062,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-212",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1079,7 +1079,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-214",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1096,7 +1096,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-215",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1111,7 +1111,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-216",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1129,7 +1129,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-217",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1146,7 +1146,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-218",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1163,7 +1163,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-220",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1178,7 +1178,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-221",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1193,7 +1193,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-223",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1208,7 +1208,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-226",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1223,7 +1223,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-229",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1241,7 +1241,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-230",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1256,7 +1256,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-234",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1273,7 +1273,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-235",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1288,7 +1288,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-237",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1305,7 +1305,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-239",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1320,7 +1320,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-242",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1335,7 +1335,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-245",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1350,7 +1350,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-246",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1367,7 +1367,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-249",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1384,7 +1384,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-251",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1399,7 +1399,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-252",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1416,7 +1416,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-253",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1431,7 +1431,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-254",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1448,7 +1448,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-255",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1465,7 +1465,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-3",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1480,7 +1480,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-5",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1495,22 +1495,22 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-6",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
     {
       "id": "bill-s-7",
       "title": "Bill S-7: Cutting Red Tape for All Canadians Act",
-      "body": "Committee report adopted on December 14, 2026 (Senate)",
+      "body": "Third reading on December 15, 2026 (Senate)",
       "policyStage": 4,
       "domains": [],
-      "opens": "2026-12-14",
+      "opens": "2026-12-15",
       "closes": null,
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-7",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1527,7 +1527,7 @@
       "open_to": "anyone",
       "source_url": "https://www.parl.ca/legisinfo/en/bill/45-1/S-8",
       "source_kind": "bill",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": null,
       "tip": ""
     },
@@ -1542,7 +1542,7 @@
       "open_to": "anyone",
       "source_url": "https://gazette.gc.ca/rp-pr/p1/2026/2026-09-19/html/index-eng.html",
       "source_kind": "gazette",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": "2026-11-28",
       "tip": ""
     },
@@ -1557,7 +1557,7 @@
       "open_to": "anyone",
       "source_url": "https://gazette.gc.ca/rp-pr/p1/2026/2026-09-26/html/index-eng.html",
       "source_kind": "gazette",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": "2026-12-05",
       "tip": ""
     },
@@ -1572,7 +1572,7 @@
       "open_to": "anyone",
       "source_url": "https://gazette.gc.ca/rp-pr/p1/2026/2026-10-03/html/index-eng.html",
       "source_kind": "gazette",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": "2026-12-12",
       "tip": ""
     },
@@ -1587,7 +1587,7 @@
       "open_to": "anyone",
       "source_url": "https://gazette.gc.ca/rp-pr/p1/2026/2026-10-10/html/index-eng.html",
       "source_kind": "gazette",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": "2026-12-19",
       "tip": ""
     },
@@ -1602,7 +1602,7 @@
       "open_to": "anyone",
       "source_url": "https://gazette.gc.ca/rp-pr/p1/2026/2026-10-17/html/index-eng.html",
       "source_kind": "gazette",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": "2026-12-26",
       "tip": ""
     },
@@ -1617,7 +1617,7 @@
       "open_to": "anyone",
       "source_url": "https://gazette.gc.ca/rp-pr/p1/2026/2026-10-24/html/index-eng.html",
       "source_kind": "gazette",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": "2027-01-02",
       "tip": ""
     },
@@ -1632,7 +1632,7 @@
       "open_to": "anyone",
       "source_url": "https://gazette.gc.ca/rp-pr/p1/2026/2026-10-31/html/index-eng.html",
       "source_kind": "gazette",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": "2027-01-09",
       "tip": ""
     },
@@ -1647,7 +1647,7 @@
       "open_to": "anyone",
       "source_url": "https://gazette.gc.ca/rp-pr/p1/2026/2026-11-06-x8/html/extra8-eng.html",
       "source_kind": "gazette",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": "2027-01-15",
       "tip": ""
     },
@@ -1662,7 +1662,7 @@
       "open_to": "anyone",
       "source_url": "https://gazette.gc.ca/rp-pr/p1/2026/2026-11-07/html/index-eng.html",
       "source_kind": "gazette",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": "2027-01-16",
       "tip": ""
     },
@@ -1677,7 +1677,7 @@
       "open_to": "anyone",
       "source_url": "https://gazette.gc.ca/rp-pr/p1/2026/2026-11-14/html/index-eng.html",
       "source_kind": "gazette",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": "2027-01-23",
       "tip": ""
     },
@@ -1692,7 +1692,7 @@
       "open_to": "anyone",
       "source_url": "https://gazette.gc.ca/rp-pr/p1/2026/2026-11-21/html/index-eng.html",
       "source_kind": "gazette",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": "2027-01-30",
       "tip": ""
     },
@@ -1707,7 +1707,7 @@
       "open_to": "anyone",
       "source_url": "https://gazette.gc.ca/rp-pr/p1/2026/2026-11-28/html/index-eng.html",
       "source_kind": "gazette",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": "2027-02-06",
       "tip": ""
     },
@@ -1722,7 +1722,7 @@
       "open_to": "anyone",
       "source_url": "https://gazette.gc.ca/rp-pr/p1/2026/2026-11-30-x9/html/extra9-eng.html",
       "source_kind": "gazette",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": "2027-02-08",
       "tip": ""
     },
@@ -1737,7 +1737,7 @@
       "open_to": "anyone",
       "source_url": "https://gazette.gc.ca/rp-pr/p1/2026/2026-12-05/html/index-eng.html",
       "source_kind": "gazette",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": "2027-02-13",
       "tip": ""
     },
@@ -1752,7 +1752,7 @@
       "open_to": "anyone",
       "source_url": "https://gazette.gc.ca/rp-pr/p1/2026/2026-12-12/html/index-eng.html",
       "source_kind": "gazette",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": "2027-02-20",
       "tip": ""
     },
@@ -1767,72 +1767,100 @@
       "open_to": "anyone",
       "source_url": "https://gazette.gc.ca/rp-pr/p1/2026/indexq3-eng.html",
       "source_kind": "gazette",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": "2027-01-22",
       "tip": ""
     },
     {
-      "id": "tender-cb-150-16523981",
-      "title": "Enterprise Fraud Risk Assessment and Implementation of Fraud Risk Management Program",
-      "body": "To provide Housing, Infrastructure and Communities Canada (HICC) with an evidence-based, enterprise-wide assessment of how fraud could affect its programs, operations, public money, property, information, systems and third-party delivery arrangements, and how effectively key controls address identified fraud scenarios.",
+      "id": "tender-cb-26-13080406",
+      "title": "Monitoring and Evaluation Services for International Assistance Programming",
+      "body": "The Department of Foreign Affairs, Trade and Development (DFATD), operating as Global Affairs Canada (GAC), requires access to qualified suppliers capable of providing professional Monitoring and Evaluation (M&E) services in support of Canada's International Assistance programming. The objective of this Supply Arrangement (SA) is to establish a pool of pre-qualified suppliers capable of providing specialized M&E services through two distinct...",
       "policyStage": 2,
-      "domains": [],
-      "opens": "2026-12-14",
-      "closes": "2027-01-18",
+      "domains": [
+        "international-defence"
+      ],
+      "opens": "2026-12-15",
+      "closes": "2027-01-31",
       "open_to": "organisation",
-      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-150-16523981",
+      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-26-13080406",
       "source_kind": "tender",
-      "verified_on": "2026-12-15",
-      "expires_on": "2027-01-18",
+      "verified_on": "2026-12-16",
+      "expires_on": "2027-01-31",
       "tip": ""
     },
     {
-      "id": "tender-cb-157-36400167",
-      "title": "DTB - Submission Gateway Replacement",
-      "body": "RFP Bidding Information (PLEASE READ): RFP documents will not be emailed directly by the Contracting Authority to the Qualified Supply Arrangement Holders who are being invited or request to be invited to bid on this requirement. Instead, all documents for this Request for Proposal (RFP) are available to download in Word format, on CanadaBuys, in both official languages, under the...",
+      "id": "tender-cb-660-35330684",
+      "title": "Community Residential Facility (CRF) - Dismas Society - Lavers House",
+      "body": "ACAN CRF Atlantic – Dismas Society Lavers House 2027-2028 An advanced contract award notice (ACAN) is a public notice indicating to the supplier community that a department or agency intends to award a contract for goods, services or construction to a pre-identified supplier, thereby allowing other suppliers to signal their interest in bidding, by submitting a statement of capabilities. If...",
       "policyStage": 2,
       "domains": [],
-      "opens": "2026-12-14",
-      "closes": "2027-01-08",
-      "open_to": "organisation",
-      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-157-36400167",
-      "source_kind": "tender",
-      "verified_on": "2026-12-15",
-      "expires_on": "2027-01-08",
-      "tip": ""
-    },
-    {
-      "id": "tender-cb-212-76780945",
-      "title": "Delivery of Key Leadership  Competencies and DND Writing  Format Training.",
-      "body": "The Department of National Defence (DND) has an \"as-and-when-requested\" requirement for the delivery of DND-owned Key Leadership Competencies (KLC #1: Introduction, KLC #2: Application and KLC #3: Advanced) and one DND Writing Format training to civilian and military personnel within the Materiel Group and other DND organizations.",
-      "policyStage": 2,
-      "domains": [],
-      "opens": "2026-12-14",
+      "opens": "2026-12-15",
       "closes": "2027-01-04",
       "open_to": "organisation",
-      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-212-76780945",
+      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-660-35330684",
       "source_kind": "tender",
-      "verified_on": "2026-12-15",
+      "verified_on": "2026-12-16",
       "expires_on": "2027-01-04",
       "tip": ""
     },
     {
-      "id": "tender-cb-763-30784992",
-      "title": "Provision of Research and Advisory Services to Support Transport Canada (TC) Digital Modernization Agenda",
-      "body": "The objective of this Contract is to provide Transport Canada (TC) with access to subscription-based research and advisory services. These services will deliver research content, diagnostic and assessment tools, advisory engagements, analyst consultations, and strategic insights to support TC’s digital modernization, business transformation, transport–related technology initiatives, data stewardship, and organizational performance objectives.",
+      "id": "tender-cb-682-65088532",
+      "title": "UAV-Based LiDAR and Photogrammetric Survey System",
+      "body": "The objective is for the National Research Council of Canada (NRC) to procure a complete enterprise Unmanned Aerial Vehicle (UAV) LiDAR mapping solution to support advanced research, environmental monitoring, precision agriculture, ecosystem assessment, geospatial modelling, and field-based phenotyping activities. The system will provide high-resolution three-dimensional (3D) spatial data, LiDAR point clouds, RGB imagery, and digital terrain and canopy models to...",
       "policyStage": 2,
-      "domains": [
-        "science-research-innovation",
-        "digital-data-privacy",
-        "transport-infrastructure-housing"
-      ],
-      "opens": "2026-12-14",
-      "closes": "2027-01-11",
+      "domains": [],
+      "opens": "2026-12-15",
+      "closes": "2027-01-20",
       "open_to": "organisation",
-      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-763-30784992",
+      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-682-65088532",
       "source_kind": "tender",
-      "verified_on": "2026-12-15",
-      "expires_on": "2027-01-11",
+      "verified_on": "2026-12-16",
+      "expires_on": "2027-01-20",
+      "tip": ""
+    },
+    {
+      "id": "tender-cb-752-50547150",
+      "title": "Comparative Cost Analysis of Single and Dual Exit 3–6 Storey Residential Building Archetypes",
+      "body": "The purpose of the proposed work is to prepare a comparative cost analysis of six (6) 3- to 6-storey residential building archetypes, each evaluated with both Single Exit and Dual Exit designs. The analysis will quantify and clearly assess cost implications, differences, and potential savings or losses between the egress configurations. The work will be performed at the Class C...",
+      "policyStage": 2,
+      "domains": [],
+      "opens": "2026-12-15",
+      "closes": "2027-01-04",
+      "open_to": "organisation",
+      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-752-50547150",
+      "source_kind": "tender",
+      "verified_on": "2026-12-16",
+      "expires_on": "2027-01-04",
+      "tip": ""
+    },
+    {
+      "id": "tender-cb-974-478628",
+      "title": "Stream 2.12 Evaluation Services Consultant Level 2 (Intermediate)",
+      "body": "The Department of National Defence has a requirement for One (1) Evaluations services consultant 2.12 - level 2 (intermediate); to provide a comprehensive review of the literature on military socialization, ongoing adaptation, and career transitions across the Canadian Armed Forces (CAF) career cycle, identifying the key challenges and enablers experienced at key transition points.",
+      "policyStage": 2,
+      "domains": [],
+      "opens": "2026-12-15",
+      "closes": "2027-01-15",
+      "open_to": "organisation",
+      "source_url": "https://canadabuys.canada.ca/en/tender-opportunities/tender-notice/cb-974-478628",
+      "source_kind": "tender",
+      "verified_on": "2026-12-16",
+      "expires_on": "2027-01-15",
+      "tip": ""
+    },
+    {
+      "id": "tender-ws5723523117-doc6036858354",
+      "title": "W6862-260176 - UPS Calibrations",
+      "body": "Request for Proposal from Department of Public Works and Government Services (PSPC), closes 2027-01-05.",
+      "policyStage": 2,
+      "domains": [],
+      "opens": "2026-12-15",
+      "closes": "2027-01-05",
+      "open_to": "organisation",
+      "source_url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110034241?anId=ANONYMOUS",
+      "source_kind": "tender",
+      "verified_on": "2026-12-16",
+      "expires_on": "2027-01-05",
       "tip": ""
     }
   ]
